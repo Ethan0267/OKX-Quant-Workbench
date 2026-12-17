@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.py[cod]
+.env
+.env.*
+config.toml
+*.pem
+*.key
+.DS_Store
+
+/data/
+/reports/
+
+.playwright-cli/
+.ruff_cache/
