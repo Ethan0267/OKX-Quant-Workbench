@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b101c">
+  <title>量化交易台 · OKX 现货</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/charts.js" defer></script>
+  <script src="/research.js" defer></script>
+  <script src="/performance.js" defer></script>
+  <script src="/portfolio.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a href="#home" class="brand" aria-label="量化交易台首页">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><b>量化交易台</b><small>OKX 现货机器人</small></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a data-page="home" href="#home">总览</a>
+        <a data-page="research" href="#research">对话回测</a>
+        <a data-page="studio" href="#studio">策略工作台</a>
+        <a data-page="backtest" href="#backtest">历史回测</a>
+        <a data-page="portfolio" href="#portfolio">组合与复盘</a>
+        <a data-page="demo" href="#demo">OKX 模拟盘</a>
+        <a data-page="live" href="#live">实盘交易</a>
+      </nav>
+      <div class="connection" id="connection"><span class="dot"></span><span>连接本机服务</span></div>
+    </div>
+  </header>
+  <main class="shell content" id="app">
+    <p class="empty" role="status">正在读取本机数据…</p>
+  </main>
+  <footer class="shell footer">
+    <span>OKX 现货量化交易台</span><span>北京时间 · UTC+8</span>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
